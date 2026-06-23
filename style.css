@@ -1,0 +1,109 @@
+body{
+    background:linear-gradient(
+        180deg,
+        #081229,
+        #0f172a
+    );
+    color:white;
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+}
+
+.subtitle{
+    text-align:center;
+    color:#94a3b8;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    margin-top:20px;
+    border-radius:15px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.active-btn{
+    background:#38bdf8;
+}
+
+.locked-btn{
+    background:#334155;
+    color:#94a3b8;
+}
+
+#showRoadmap{
+    background:#22c55e;
+    margin-top:25px;
+}
+
+.hidden{
+    display:none;
+}
+
+.mission{
+    background:#1e293b;
+    padding:15px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:64px;
+    margin-bottom:10px;
+}
+
+.hero-text{
+    color:#94a3b8;
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.hero-card{
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    width:450px;
+    max-width:90%;
+    box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+.hero-card h2{
+    margin-bottom:15px;
+}
+
+.start-btn{
+    background:#22c55e;
+    color:white;
+    margin-top:20px;
+    font-size:18px;
+    padding:15px;
+}
